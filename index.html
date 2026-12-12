@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTasks</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header>
+        <h1 id="title">Smart<span id="tasks">Tasks</span></h1>
+        <p id="sub">Fique organizado e produtiva com SmartTasks.</p>
+    </header>
+
+    <main class="container">
+        <div class="tarefa">
+           <div> <input type="text" id="tarefa" placeholder="Digite uma tarefa"> </div>
+            <div><button id="adicionar">Adicionar Tarefa</button></div>
+        </div>
+
+
+        <div id="lista">
+             <ul id="exibir">
+        </ul>
+        </div>
+       
+
+        <div class="estatistica">
+             <div id="totaltarefa"><span id="tas">0</span> <p id="esta">Total</p></div>
+             <div id="activo"> <span id="active">0</span> <p  id="esta">Pendentes</p></div>
+             <div id="completado"><span id="complet">0</span> <p  id="esta">Concluídas</p></div>
+        </div>
+        
+    </main>
+
+    <main id="deletes">
+        <div id="delete">
+        <h3>Excluir?</h3>
+        <p id="acao">Essa ação não pode ser desfeita!</p>
+        <div id="cc">
+            <div><button id="confirmar">Confirmar</button></div>
+            <div><button id="cancelar">Cancelar</button></div>
+        </div>
+    </div>
+    </main>
+    
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

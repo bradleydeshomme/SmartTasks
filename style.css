@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f8ff;
+
+
+}
+
+header{
+    margin-top: 50px;
+    background-color: white;
+    border: 1px solid grey;
+    width: 650px;
+    padding: 10px 10px;
+    border-radius: 10px;
+
+}
+
+#title{
+  font-size: 2.1rem;
+}
+#tasks{
+    color: #1e90ff;
+    font-size: 1.3rem;
+}
+
+#sub{
+    color: grey;
+    font-size: 0.9rem;
+}
+
+.container{
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid grey;
+    width: 650px;
+    padding: 10px 10px;
+    margin-top: 30px;
+    margin-bottom: 30px
+}
+
+.tarefa{
+    background-color:;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 10px 10px;
+    display: flex;
+    gap: 15px;
+
+}
+
+#tarefa{
+  width: 430px;
+  height: 40px;
+  padding: 10px 10px;
+  border-radius: 5px;
+  border: 1px solid #1e90ff;
+  background-color: #f8f8ff;
+  font-size: 0.9rem;
+}
+#tarefa{
+    border-color: #1e90ff;
+}
+
+#adicionar{
+ width: 160px;
+ height: 40px;
+ border-radius: 5px;
+ border: none;
+ font-size: 1rem;
+ color: white;
+ background-color:#228B22 ;
+ font-weight: 500;
+ cursor: pointer;
+ transition: all 0.3s ease;
+
+}
+
+#adicionar:hover{
+    background-color:#008000;
+    transform: translateY(-2px);
+}
+
+.exibir{
+    background-color: white;
+    border: 1px solid grey;
+    margin-top: 10px;
+    padding: 10px 10px;
+    border-radius: 5px;
+    width: 630px;
+}
+
+.estatistica{
+    background-color: white;
+    margin-top: 10px;
+    border: 1px solid grey;
+    padding: 10px 10px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 5px;
+    
+}
+
+#totaltarefa{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#activo{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#completado{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#esta{
+    font-size: 0.6rem;
+}
+
+#tas{
+    font-size: 2.8rem;
+}
+
+#active{
+     font-size: 2.8rem;
+    color: #1e90ff;
+}
+
+#complet{
+     font-size: 2.8rem;
+    color: #228B22;
+}
+
+#lista{
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    padding: 10px 10px;
+    border: 1px solid grey;
+    margin-top: 10px;
+}
+.x{
+    font-family: 'verdana';
+    font-size: 1rem;
+    color: red;
+    
+
+}
+.item{
+  border: 1px solid grey;
+  border-radius: 5px;
+  padding: 10px 10px;
+  width: 600px;
+  text-decoration: none;
+  font-family: verdana;
+  font-size: 0.9rem;
+  color: #111827;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: white;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+#deletes{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background-color: rgb(0,0,0,0.6);
+}
+
+#delete{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:  1px solid grey;
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px 10px;
+    text-align: center;
+    width: 300px;
+    
+}
+
+#acao{
+    padding: 5px 5px;
+}
+
+#cc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+#confirmar{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    background-color: #ff0000;
+    color: #FFFFFF;
+     box-shadow: 0 0 20px rgb(0,0,0,0.5);
+     transition: all 0.3s ease;
+}
+
+#confirmar:hover{
+    background-color: #d20505;
+    transform: translateY(-4px);
+}
+
+#cancelar{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+     box-shadow: 0 0 20px rgb(0,0,0,0.5);
+    font-weight: 600;
+    border: none;
+    background-color:  rgb(87, 82, 82);
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+#cancelar:hover{
+    background-color: rgb(44, 43, 41);
+    transform: translateY(-4px);
+}
