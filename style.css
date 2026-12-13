@@ -253,7 +253,7 @@ header{
     transform: translateY(-4px);
 }
 
-/* PARA CELULARES*/
+/* PARA CELULARES 480 pixels*/
 
 @media screen and (max-width: 480px) { 
      
@@ -349,6 +349,119 @@ header{
   border-radius: 5px;
   padding: 10px 10px;
   width: 400px;
+  text-decoration: none;
+  font-family: verdana;
+  font-size: 0.9rem;
+  color: #111827;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: white;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+
+
+    
+}
+
+/*CELULARES COM 360 PIXELS*/
+@media screen and (max-width: 360px) { 
+     
+header{
+    margin-top: 70px;
+    width: 340px;
+
+}
+
+#title{
+  font-size: 2.1rem;
+}
+#tasks{
+    color: #1e90ff;
+    font-size: 1.3rem;
+}
+
+#sub{
+    color: grey;
+    font-size: 0.8rem;
+}
+
+.container{
+    width: 340px;
+}
+
+.tarefa{
+    border-radius: 5px;
+    padding: 10px 10px;
+    display: flex;
+    gap: 5px;
+
+}
+
+#tarefa{
+  width: 200px;
+  height: 40px;
+  padding: 10px 10px;
+  border-radius: 5px;
+  border: 1px solid #1e90ff;
+  background-color: #f8f8ff;
+  font-size: 0.9rem;
+}
+#tarefa{
+    border-color: #1e90ff;
+}
+
+#adicionar{
+ width: 90px;
+ height: 40px;
+ border-radius: 5px;
+ border: none;
+ font-size: 1rem;
+ color: white;
+ background-color:#228B22 ;
+ font-weight: 500;
+ cursor: pointer;
+ transition: all 0.3s ease;
+
+}
+
+#adicionar:hover{
+    background-color:#008000;
+    transform: translateY(-2px);
+}
+.texto-desktop {
+        display: none;
+    }
+
+.texto-mobile{
+ display: inline;
+}
+
+
+
+#lista{
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    padding: 10px 10px;
+    border: 1px solid grey;
+    margin-top: 10px;
+}
+.x{
+    font-family: 'verdana';
+    font-size: 1rem;
+    color: red;
+    
+
+}
+.item{
+  border: 1px solid grey;
+  border-radius: 5px;
+  padding: 10px 10px;
+  width: 300px;
   text-decoration: none;
   font-family: verdana;
   font-size: 0.9rem;
